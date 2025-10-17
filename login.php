@@ -1,7 +1,7 @@
 <?php
 session_start();
 $username_valid = "unnes";
-$password_valid = "123456";
+$password_valid = "1234567";
 
 if (!isset($_POST['username']) || !isset($_POST['password'])) {
     header( 'Location: index.html');
@@ -18,7 +18,7 @@ if($username ==  $username_valid && $password == $password_valid){
     'login_at' => date('Y-m-d H:i:s')
     ];
 
-    echo " selamat datang : " . $username . ', anda telah login sebanyak: ' . count($_SESSION['login']) . ' kali';
+    echo " Welcome : " . $username . ', anda telah login sebanyak: ' . count($_SESSION['login']) . ' kali';
 
     echo'<br>';
     echo'<a href="logout.php">logout</a>';
